@@ -13,7 +13,8 @@ _**Colors: (No Alpha)**_
 * Finished Iron/Steel Frame (Hex/RGB): #000000 , RGB(0,0,0)
 * Half-Finished Iron/Steel Frame (Hex/RGB): #555555 , RGB(85,85,85)
 * Just Iron/Steel Frame (Hex/RGB): #aaaaaa, RGB(170,170,170)
-Transparency unsupported, make sure the color is solid, i.e no opacity applied.
+
+* Transparency unsupported, make sure the color is solid, i.e no opacity applied.
 
 
 _**How it works:**_
