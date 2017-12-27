@@ -25,5 +25,5 @@ _**How it works:**_
 1. Copy the XML output text on the right into your Stationeers world.xml file and save, or click Save and find the world.xml file using the dialog! (WARNING! Altering the save file is irreversible without backups!)
 1. **In the current version of this software, each time you convert the img it inserts duplicate Iron/Steel Frames into the XML file, please take care to only click the Convert Button once, otherwise you will be inserting duplicate Iron/Steel Frames into the XML file and effectively making double stacked Frames in game.**
 
+![](http://g.recordit.co/FvJx6qUxT2.gif)
 
-![test](http://g.recordit.co/FvJx6qUxT2.gif)
