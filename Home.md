@@ -1,7 +1,7 @@
 # **Greetings!**
 
-Want to create a big and impressive stations to RP on but don't have time to build it yourself?
-Well, I can help you with that! 
+_Want to create a big and impressive stations to RP on but don't have time to build it yourself?_
+_Well, I can help you with that! _
 
 This software was created to help quickly create structures that would otherwise take forever to do by hand.
 Users can "Draw" their desired Iron Frame structure in image processing software, and save it as .PNG file.
