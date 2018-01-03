@@ -1,4 +1,4 @@
-Greetings!
+# **Greetings!**
 
 Want to create a big and impressive stations to RP on but don't have time to build it yourself?
 Well, I can help you with that! 
@@ -6,23 +6,23 @@ Well, I can help you with that!
 This software was created to help quickly create structures that would otherwise take forever to do by hand.
 Users can "Draw" their desired Iron Frame structure in image processing software, and save it as .PNG file.
 
-Example of Layering:
-![](https://im4.ezgif.com/tmp/ezgif-4-8436366bc6.gif)
-Result of Conversion:
+Example of Layering:  
+![](https://im4.ezgif.com/tmp/ezgif-4-8436366bc6.gif)  
+Result of Conversion:  
 ![](https://i.imgur.com/iGY58dS.jpg?1)
 
 When drawing your .PNG structure:
 Only use these three colors to draw the structure as each color represents the Iron/Steel Frame build state.
-**Make Sure your you disable Transparency when saving PNG's**
-_**Colors: (Hex/RGB)**_
+
+# _**Colors: (Hex/RGB)**_
 * Finished Iron/Steel Frame: #000000 , RGB(0,0,0)
 * Half-Finished Iron/Steel Frame: #555555 , RGB(85,85,85)
 * Just Iron/Steel Frame: #aaaaaa, RGB(170,170,170)
 
-* Transparency unsupported, make sure the color is solid, i.e no opacity applied.
+*** Transparency unsupported, make sure the color is solid, i.e no opacity applied and the image background is solid white!. **
 
 
-_**How it works:**_
+# _**How it works:**_
 1. Run the .exe
 1. Select your save file 
 1. Select your .PNG file containing the desired shape you want to import.
