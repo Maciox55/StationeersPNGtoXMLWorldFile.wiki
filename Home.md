@@ -25,7 +25,7 @@ Only use these three colors to draw the structure as each color represents the I
 
 # _**GIFs and Stuff**_
 Example of Layering:  
-![](https://im4.ezgif.com/tmp/ezgif-4-8436366bc6.gif)  
+![](https://media.giphy.com/media/l49JVmbjqYHo0Psqs/giphy.gif)  
 Result of Conversion:  
 ![](https://i.imgur.com/iGY58dS.jpg?1)
 
